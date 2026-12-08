@@ -1,0 +1,18 @@
+{
+  "name": "staff-monthly-routine",
+  "version": "1.0.0",
+  "description": "組織で働くスタッフに毎月回してもらう Claude の定例点検。セキュリティセルフチェック、AI活用コーチング、スキル棚卸しを1回でまとめて回す。組織で AI 活用を進める担当者が組織全体または各自に入れて使う。結果の出力先（サービス・場所・書き方）は組織ごとに選べ、選ばなければチャットとローカルのファイルだけで完結する。",
+  "author": {
+    "name": "yu23ki14",
+    "url": "https://github.com/yu23ki14"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "staff",
+    "monthly",
+    "ai-adoption",
+    "skills",
+    "japanese"
+  ]
+}

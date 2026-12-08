@@ -1,0 +1,44 @@
+{
+  "_comment": "誤検知を減らすための除外設定。seccheck_scan.py が secrets/config 走査時に読む。",
+  "_updated": "2026-08-27",
+  "skip_dirs": [
+    "fixtures",
+    "__fixtures__",
+    "testdata",
+    "test-data",
+    "snapshots",
+    "__snapshots__",
+    "locale",
+    "locales",
+    "i18n"
+  ],
+  "skip_globs": [
+    "*/CHANGELOG.md",
+    "*/LICENSE",
+    "*/LICENSE.txt",
+    "*.po",
+    "*.mo",
+    "*.pot",
+    "*/package-lock.json",
+    "*/yarn.lock",
+    "*/pnpm-lock.yaml",
+    "*/poetry.lock",
+    "*/Cargo.lock",
+    "*/composer.lock",
+    "*/Gemfile.lock",
+    "*/go.sum"
+  ],
+  "per_root": [
+    {
+      "match": "saga-broadlistening",
+      "disable_rules": ["CONF-NONPUBLIC"],
+      "reason": "「公開/非公開」がプロダクトの機能名として頻出するため、非公開判定を無効化（CONF-MARK と CONF-PREPUB は有効のまま）"
+    }
+  ],
+  "_how_to_add": [
+    "skip_dirs: ディレクトリ名。そのディレクトリ以下を丸ごと走査対象から外す。",
+    "skip_globs: パスの glob。絶対パス・ルート相対・ファイル名のいずれでも当たる。",
+    "per_root: match に含まれるパスに対して disable_rules のルールだけ無効化する。reason は必須（レポートに出る）。",
+    "リポジトリ固有語で毎月同じ誤検知が出るときは per_root に足す。ルール全体を切らず、必要な1〜2ルールだけ切る。"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "組織の既定値。空のままなら外部のサービスには何も出さず、チャットとローカルのファイルだけで完結する。組織で配るときは、ここに組織の値を書く。個人の上書きは ~/.claude/staff-monthly-routine/config.json（routine-setup スキルで作れる）。トークンやパスワードは書かない。",
+  "org_name": "",
+  "security_contact": "",
+  "org_allowlist_path": "",
+  "destinations": {
+    "security_summary": { "provider": "", "location": "", "format": "" },
+    "coach_report": { "provider": "", "location": "", "format": "" },
+    "skill_registry": { "provider": "", "location": "", "format": "" }
+  }
+}

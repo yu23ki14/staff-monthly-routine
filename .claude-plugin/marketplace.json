@@ -1,0 +1,17 @@
+{
+  "name": "staff-monthly-routine",
+  "owner": {
+    "name": "yu23ki14"
+  },
+  "metadata": {
+    "description": "組織のスタッフに毎月回してもらう Claude の定例点検（セキュリティセルフチェック・AI活用コーチング・スキル棚卸し）"
+  },
+  "plugins": [
+    {
+      "name": "staff-monthly-routine",
+      "source": "./plugins/staff-monthly-routine",
+      "description": "組織のスタッフが月1回、セキュリティセルフチェック・AI活用コーチング・スキル棚卸しをまとめて回す。AI 活用の推進担当が配る。結果の出力先は組織ごとに選べる。",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "_comment": "組織で承認済みの MCP サーバー / スキル / 外部送信先。判定サブエージェントが I5・I2 の照合に使う。これは汎用のひな形。自分の組織で使う MCP サーバー（チャットツール・ドキュメントツールなどのコネクタ）とその送信先ドメイン・自作スキル・自組織のドメインを足したものを用意し、設定の org_allowlist_path でその場所を指すか、フォークしてこのファイルを直接編集する。",
+  "_maintainer": "組織のセキュリティ担当",
+  "_updated": "",
+  "approved_mcp_servers": [
+    "claude-in-chrome",
+    "remote-devices",
+    "visualize"
+  ],
+  "approved_skill_sources": [
+    "anthropic",
+    "anthropic-example"
+  ],
+  "approved_outbound_domains": [
+    "github.com",
+    "raw.githubusercontent.com",
+    "code.claude.com",
+    "docs.claude.com",
+    "claude.com",
+    "api.anthropic.com"
+  ],
+  "expected_hook_commands": [
+    "npm run lint",
+    "npm test",
+    "prettier",
+    "ruff",
+    "black"
+  ],
+  "notes": [
+    "approved_mcp_servers に無いサーバーが .mcp.json や ~/.claude.json にあれば I5 の所見にする。",
+    "approved_outbound_domains 以外への送信・fetch 指示が設定物に書かれていれば I2 の所見にする。",
+    "source: custom のスキルは『承認済み』ではない。approved_custom_skills に名前があるものだけを承認済みとして扱い、無いものは I5 の所見（人が確認）にする。自作スキルが増えたらここに追記する。",
+    "このファイルは組織の実態に合わせて編集してよいが、緩めた場合は理由をレポートに書く。"
+  ],
+  "approved_custom_skills": [
+    "monthly-routine",
+    "security-check",
+    "ai-work-coach",
+    "skill-share",
+    "routine-setup"
+  ],
+  "approved_organization_uuids": [],
+  "_uuid_note": "自組織の Claude の組織 UUID。実行中セッションの CLAUDE_CODE_ORGANIZATION_UUID は常に承認済みとして扱われるため、ここに書くのは『他プロファイルを組織用と認める』ため。空のままでも動く（そのときは実行中のセッション以外のプロファイルは毎回確認になる）。"
+}
